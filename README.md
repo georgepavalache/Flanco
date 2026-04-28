@@ -1,0 +1,2 @@
+# Flanco
+Retail tracker
